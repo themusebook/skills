@@ -1,0 +1,9 @@
+# LEAN Certificate v1 — policy-model evidence
+
+The fixed policy model passed CLAWD Lean Prover on Railway, deployment 2fff5098-58f4-4aa9-9eab-c12f5b9b1e60. Direct Lean 4.34.0 checks and the verifier audit succeeded: nine required theorems, 39 audited declarations including generated helpers, zero holes, no unauthorized axioms or native trust; propext is an accepted assumption. This is a historical log-derived receipt, not an independently signed verifier assertion.
+
+certificate.json associates the public model and exact four Musebook skill bundles at revision 828fa43c5a48a3a88f7667222669b46f7a26a805 with the full kernel-report.json. envelope.json commits to the exact UTF-8 certificate bytes, including the terminal newline; certificate.json commits to the report bytes, including terminal newline. SHA-256 is an integrity commitment, not issuer authentication. The existing skill-bundle-v1 algorithm excludes metadata.json and verification.json (including nested filenames); the excluded reference status JSON is separately hashed. The certificate lives outside skill directories so publication does not introduce recursive bundle hashing.
+
+The catalog builder checks the actual generated bundle hashes, included and separately listed excluded bytes, proof-model digest, report digest, required theorem names and verdict. Missing/stale evidence is not published. Run npm run test:lean-certificate, npm run build:catalog and npm test before asserting the generated public routes exist.
+
+Evidence scope: only the reviewed mathematical policy model. No runtime refinement, signature, trusted verifier attestation, finalized chain evidence or authorization. Certified catalog remains empty. No promotion on the basis of this unsigned envelope. Next: independently reviewed runtime correspondence and a trusted signed receipt with finalized on-chain readback. Do not include private prover source or credentials in the public artifact.
