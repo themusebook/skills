@@ -1,0 +1,23 @@
+{
+  "schema": "clawd.skill-policy-verification.v1",
+  "status": "pending_kernel_check",
+  "toolchain": "leanprover/lean4:v4.34.0",
+  "model": "SkillPolicy.lean",
+  "candidateTheorems": [
+    "no_sign",
+    "no_submit",
+    "no_pay",
+    "no_deploy",
+    "no_disclose",
+    "paper_only",
+    "sandbox_only",
+    "attestation_unsigned_only",
+    "proof_local_only"
+  ],
+  "proofProvider": "clawd-lean-prover",
+  "providerInvoked": false,
+  "independentCheck": false,
+  "runtimeRefinement": false,
+  "attestation": "not_submitted",
+  "authorizesExecution": false
+}
