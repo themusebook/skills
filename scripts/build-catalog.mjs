@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import { createHash } from "node:crypto";
+import { certifiedCatalog } from "./lean-admission.mjs";
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -380,6 +381,8 @@ async function renderPublic(skills) {
       verification: `/api/skills/${skill.slug}/verification.json`,
     });
   }
+
+  files.set("api/lean-certified.json", `${JSON.stringify(certifiedCatalog(verifications), null, 2)}\n`);
 
   const registry = renderOnchainRegistry(catalog, verifications);
   files.set("api/verification.json", `${JSON.stringify(registry, null, 2)}\n`);
