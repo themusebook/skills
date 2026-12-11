@@ -88,3 +88,11 @@ Anyone can verify any skill against the anchor, with no trust in GitHub or the s
 | `--rpc <url>` | Custom RPC endpoint |
 | `--keypair <path>` | Keypair JSON to pay and sign with |
 | `--skip-arweave` | Re-anchor using the Arweave tx IDs from the last receipt |
+
+## LEAN skill research and formal evidence
+
+Four candidate workflows are available under `skills/solana/lean-*`: proof verification, sandbox coding, paper trading and unsigned attestation. Their standalone [policy model](skills/solana/lean-proof-verification/references/SkillPolicy.lean), [specification](skills/solana/lean-proof-verification/references/SPEC.md) and [pending evidence record](skills/solana/lean-proof-verification/references/verification.json) are mirrored from the reviewed canonical skill source. Nine candidate theorems model permitted effects; no independent kernel check or runtime refinement has been established by this change.
+
+Reuse the existing bundle hash and Merkle commitment. A formal certificate must separately bind the exact skill version, theorem, proof, checker/toolchain and assumptions, and a finalized authenticated chain record must bind the same evidence. Hash anchoring, scanner results and agent identity are not proof correctness. The [SolanaOS integration](https://github.com/Solizardking/SolanaOS) and [Clawd receipt registry](https://github.com/Solizardking/solana-clawd/pull/71) remain research-stage. The workflows authorize no signing, payments, live orders, deployments or external proof disclosure. Catalog regeneration does not publish an on-chain anchor.
+
+Rebuild with `npm run build:catalog`, then run `npm test`. The existing relay regenerates catalog artifacts after merge; verify that workflow before claiming distribution. Keep paid and on-chain publication disabled unless separately approved.
