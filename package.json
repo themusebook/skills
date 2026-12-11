@@ -29,7 +29,8 @@
     "relay:upload": "node scripts/upload-relay-server.mjs",
     "relay:upload:dev": "SKILLHUB_PAYMENT_NETWORK=devnet node scripts/upload-relay-server.mjs",
     "ledger:export": "node scripts/export-public-ledger.mjs",
-    "test": "node scripts/build-catalog.mjs --check && node scripts/smoke-test-skills.mjs && node bin/skills.mjs list --json >/dev/null && node scripts/test-premiere-skills.mjs && node scripts/test-pump-fun-catalog.mjs"
+    "test": "npm run test:lean-admission && node scripts/build-catalog.mjs --check && node scripts/smoke-test-skills.mjs && node bin/skills.mjs list --json >/dev/null && node scripts/test-premiere-skills.mjs && node scripts/test-pump-fun-catalog.mjs",
+    "test:lean-admission": "node --test scripts/lean-admission.test.mjs"
   },
   "engines": {
     "node": ">=18"
