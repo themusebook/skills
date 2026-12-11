@@ -2,6 +2,7 @@
 
 import { createHash } from "node:crypto";
 import { certifiedCatalog } from "./lean-admission.mjs";
+import { validatePolicyEvidence } from "./lean-certificate.mjs";
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -382,6 +383,21 @@ async function renderPublic(skills) {
     });
   }
 
+  const evidenceDir = path.join(ROOT, "evidence", "lean", "v1");
+  const payloadBytes = await readFile(path.join(evidenceDir, "certificate.json"));
+  const reportBytes = await readFile(path.join(evidenceDir, "kernel-report.json"));
+  const envelopeBytes = await readFile(path.join(evidenceDir, "envelope.json"));
+  try {
+    const status = validatePolicyEvidence({payloadBytes, reportBytes, envelopeBytes, verifications, files});
+    files.set("api/lean/evidence/v1/certificate.json", payloadBytes);
+    files.set("api/lean/evidence/v1/kernel-report.json", reportBytes);
+    files.set("api/lean/evidence/v1/envelope.json", envelopeBytes);
+    files.set("api/lean/evidence/v1/status.json", JSON.stringify(status,null,2)+"\n");
+  } catch (error) {
+    // No stale or mismatched certificate is published. Ordinary catalog is unaffected.
+    files.set("api/lean/evidence/v1/status.json", JSON.stringify({status:"unavailable_or_stale",certifiesSkill:false,authorizesExecution:false},null,2)+"\n");
+    console.warn(error.message);
+  }
   files.set("api/lean-certified.json", `${JSON.stringify(certifiedCatalog(verifications), null, 2)}\n`);
 
   const registry = renderOnchainRegistry(catalog, verifications);
