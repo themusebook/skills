@@ -3,6 +3,7 @@
 import { createHash } from "node:crypto";
 import { certifiedCatalog } from "./lean-admission.mjs";
 import { validatePolicyEvidence } from "./lean-certificate.mjs";
+import { verifyWitness } from "./lean-witness.mjs";
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -393,6 +394,22 @@ async function renderPublic(skills) {
     files.set("api/lean/evidence/v1/kernel-report.json", reportBytes);
     files.set("api/lean/evidence/v1/envelope.json", envelopeBytes);
     files.set("api/lean/evidence/v1/status.json", JSON.stringify(status,null,2)+"\n");
+    let witnessStatus = {status:"unsigned",certifiesSkill:false,authorizesExecution:false};
+    try {
+      const trustBytes = await readFile(path.join(evidenceDir,"witness-trust.json"));
+      const trust = JSON.parse(trustBytes);
+      // Only the reviewed repository trust store is accepted, never one from a receipt.
+      files.set("api/lean/evidence/v1/witness-trust.json",trustBytes);
+      if (existsSync(path.join(evidenceDir,"witness-receipt.json"))) {
+        const receiptBytes = await readFile(path.join(evidenceDir,"witness-receipt.json"));
+        witnessStatus = verifyWitness({certificateBytes:payloadBytes,reportBytes,receipt:JSON.parse(receiptBytes),trust});
+        files.set("api/lean/evidence/v1/witness-receipt.json",receiptBytes);
+      }
+    } catch (error) {
+      witnessStatus = {status:"invalid_or_untrusted",certifiesSkill:false,authorizesExecution:false};
+      console.warn(error.message);
+    }
+    files.set("api/lean/evidence/v1/witness-status.json",JSON.stringify(witnessStatus,null,2)+"\n");
   } catch (error) {
     // No stale or mismatched certificate is published. Ordinary catalog is unaffected.
     files.set("api/lean/evidence/v1/status.json", JSON.stringify({status:"unavailable_or_stale",certifiesSkill:false,authorizesExecution:false},null,2)+"\n");
