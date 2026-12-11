@@ -1737,6 +1737,58 @@
       "offchainEnabled": false
     },
     {
+      "slug": "solana/lean-onchain-attestation",
+      "name": "lean-onchain-attestation",
+      "category": "Solana / Blockchain",
+      "mode": "tip",
+      "merchant": {
+        "name": "Skill Hub",
+        "wallet": ""
+      },
+      "network": "mainnet",
+      "onchainEnabled": false,
+      "offchainEnabled": false
+    },
+    {
+      "slug": "solana/lean-paper-trading",
+      "name": "lean-paper-trading",
+      "category": "Solana / Blockchain",
+      "mode": "tip",
+      "merchant": {
+        "name": "Skill Hub",
+        "wallet": ""
+      },
+      "network": "mainnet",
+      "onchainEnabled": false,
+      "offchainEnabled": false
+    },
+    {
+      "slug": "solana/lean-proof-verification",
+      "name": "lean-proof-verification",
+      "category": "Solana / Blockchain",
+      "mode": "tip",
+      "merchant": {
+        "name": "Skill Hub",
+        "wallet": ""
+      },
+      "network": "mainnet",
+      "onchainEnabled": false,
+      "offchainEnabled": false
+    },
+    {
+      "slug": "solana/lean-verified-coding",
+      "name": "lean-verified-coding",
+      "category": "Solana / Blockchain",
+      "mode": "tip",
+      "merchant": {
+        "name": "Skill Hub",
+        "wallet": ""
+      },
+      "network": "mainnet",
+      "onchainEnabled": false,
+      "offchainEnabled": false
+    },
+    {
       "slug": "sponge-wallet",
       "name": "sponge-wallet",
       "category": "Solana / Blockchain",
@@ -7991,7 +8043,7 @@
     },
     {
       "slug": "engineering/prototype",
-      "name": "prototype",
+      "name": "engineering-prototype",
       "category": "Utilities",
       "mode": "tip",
       "merchant": {

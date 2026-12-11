@@ -3,9 +3,9 @@
 <img src="./assets/hub-banner.svg" alt="Skill Hub — an animated constellation of agent skills" width="100%" />
 
 [![skills.sh](https://skills.sh/b/Solizardking/skills)](https://skills.sh/Solizardking/skills)
-![Skills](https://img.shields.io/badge/skills-645-8A2BE2?style=flat-square) ![Categories](https://img.shields.io/badge/categories-10-00C2FF?style=flat-square) ![Google](https://img.shields.io/badge/google_integration-69_skills-4285F4?style=flat-square) ![NVIDIA](https://img.shields.io/badge/nvidia_integration-229_skills-76B900?style=flat-square) ![Verified](https://img.shields.io/badge/merkle-verified-14F195?style=flat-square) ![Arweave](https://img.shields.io/badge/arweave-permanent-222222?style=flat-square) ![Solana](https://img.shields.io/badge/solana-anchored-9945FF?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-649-8A2BE2?style=flat-square) ![Categories](https://img.shields.io/badge/categories-10-00C2FF?style=flat-square) ![Google](https://img.shields.io/badge/google_integration-69_skills-4285F4?style=flat-square) ![NVIDIA](https://img.shields.io/badge/nvidia_integration-229_skills-76B900?style=flat-square) ![Verified](https://img.shields.io/badge/merkle-verified-14F195?style=flat-square) ![Arweave](https://img.shields.io/badge/arweave-permanent-222222?style=flat-square) ![Solana](https://img.shields.io/badge/solana-anchored-9945FF?style=flat-square)
 
-**645 installable agent skills** — including a **69-skill Google integration** and a **229-skill NVIDIA stack** (CUDA, Jetson, NeMo, DeepStream, cuOpt, TAO, Holoscan, Earth-2). Every one is a `SKILL.md` playbook your agent can pull off the shelf —
+**649 installable agent skills** — including a **69-skill Google integration** and a **229-skill NVIDIA stack** (CUDA, Jetson, NeMo, DeepStream, cuOpt, TAO, Holoscan, Earth-2). Every one is a `SKILL.md` playbook your agent can pull off the shelf —
 hashed, Merkle-rooted, and ready to be pinned to Arweave and anchored on Solana.
 
 *Pick a cabinet. Pull the lever. The right playbook lights up.* 🕹️
@@ -20,7 +20,7 @@ Ten zones. Every skill lives in exactly one. Click a zone to jump to its catalog
 
 | Zone | Skills | Power level | What lives here |
 |---|---:|---|---|
-| [🟣 **Solana / Blockchain**](#-solana--blockchain) | 157 | `████████████░░░░░░` | The deep end: DeFi, perps, tokens, ZK, and on-chain agents |
+| [🟣 **Solana / Blockchain**](#-solana--blockchain) | 161 | `█████████████░░░░░` | The deep end: DeFi, perps, tokens, ZK, and on-chain agents |
 | [🛠️ **Dev Tools / Agents**](#️-dev-tools--agents) | 87 | `███████░░░░░░░░░░░` | Build, orchestrate, and ship with agent tooling |
 | [📣 **Google / Ads**](#-google--ads) | 11 | `█░░░░░░░░░░░░░░░░░` | Google Ads APIs, campaigns, and reporting |
 | [📈 **Google / Analytics**](#-google--analytics) | 2 | `█░░░░░░░░░░░░░░░░░` | GA4 data APIs and measurement |
@@ -37,7 +37,7 @@ The hub is a source catalog plus generated distribution surfaces. Canonical skil
 
 | Layer | What it contains | Main paths |
 |---|---|---|
-| Skill sources | 645 canonical skills. Each slug is the directory path (relative to `skills/`) that owns a `SKILL.md`. | `skills/*/SKILL.md`, `skills/google/**/SKILL.md`, `skills/nvidia/*/SKILL.md`, `skills/anthropic-skills/*/SKILL.md`, plus optional `references/`, `scripts/`, `assets/`, and `agents/` folders |
+| Skill sources | 649 canonical skills. Each slug is the directory path (relative to `skills/`) that owns a `SKILL.md`. | `skills/*/SKILL.md`, `skills/google/**/SKILL.md`, `skills/nvidia/*/SKILL.md`, `skills/anthropic-skills/*/SKILL.md`, plus optional `references/`, `scripts/`, `assets/`, and `agents/` folders |
 | Catalog builder | The single source of generated truth for README, Hub docs, catalog JSON, public API, static UI, bundle hashes, and Merkle registry. | [`scripts/build-catalog.mjs`](./scripts/build-catalog.mjs), [`catalog.json`](./catalog.json), [`skills.sh.json`](./skills.sh.json), [`HUB.md`](./HUB.md) |
 | Installer CLI | Lists and installs skills into agent skill roots without external dependencies. | [`bin/skills.mjs`](./bin/skills.mjs), [`package.json`](./package.json) |
 | Static site and API | Browser catalog, per-skill metadata, mirrored `SKILL.md` files, copied public resources, CORS-ready JSON endpoints, and generated payment config. | [`public/index.html`](./public/index.html), [`public/api/skills.json`](./public/api/skills.json), `public/api/skills/**`, [`public/api/monetization.json`](./public/api/monetization.json) |
@@ -48,7 +48,7 @@ The hub is a source catalog plus generated distribution surfaces. Canonical skil
 
 ### Source Families
 
-This is the same 645-skill inventory grouped by where the source directories live. The full per-skill catalog appears below.
+This is the same 649-skill inventory grouped by where the source directories live. The full per-skill catalog appears below.
 
 | Source family | Skills | What it covers |
 |---|---:|---|
@@ -56,7 +56,7 @@ This is the same 645-skill inventory grouped by where the source directories liv
 | `single/root skills` | 137 | One-skill source directories for local tools, messaging, utilities, media, devices, and specialized workflows. |
 | `google/*` | 69 | Nested Google Ads, Analytics, Cloud, GKE, BigQuery, Firebase, Gemini, and Well-Architected Framework skills. |
 | `pump/pumpfun/*` | 29 | Pump.fun and pump-program launch, fee, security, wallet, testing, SDK, and token-lifecycle workflows. |
-| `solana/*` | 25 | Solana development, formal verification, Clawd, Redpill verifier, rent-free, and agentic-commerce skills. |
+| `solana/*` | 29 | Solana development, formal verification, Clawd, Redpill verifier, rent-free, and agentic-commerce skills. |
 | `design-motion/*` | 20 | Premiere design and motion: Apple HIG, Emil design-eng, animation vocabulary, and review animations. |
 | `vulcan/*` | 18 | Vulcan/Phoenix perps trading skills for onboarding, market intel, execution, grids, TWAP, TP/SL, margin, and risk. |
 | `anthropic-skills/*` | 17 | Imported Anthropic-format skills for documents, spreadsheets, design, web apps, MCP, artifacts, and skill creation. |
@@ -127,6 +127,13 @@ npx github:Solizardking/skillhub install --eve                      # eve (agent
 ## 🌟 Featured Runs
 
 **Premiere loadouts first** — engineering, orchestration, productivity, design, research, authoring, and ops. NVIDIA, Solana, and trading runs follow:
+
+<details>
+<summary><strong>🔬 LEAN skill research</strong> — candidate formal policy proofs, sandbox coding, paper trading and unsigned on-chain evidence; verification pending <em>(4 skills)</em></summary>
+
+[`solana/lean-onchain-attestation`](./skills/solana/lean-onchain-attestation/SKILL.md) · [`solana/lean-paper-trading`](./skills/solana/lean-paper-trading/SKILL.md) · [`solana/lean-proof-verification`](./skills/solana/lean-proof-verification/SKILL.md) · [`solana/lean-verified-coding`](./skills/solana/lean-verified-coding/SKILL.md)
+
+</details>
 
 <details>
 <summary><strong>🎯 Engineering mode</strong> — ship software the Matt Pocock way: TDD, triage, implement, architecture, specs, tickets <em>(17 skills)</em></summary>
@@ -246,7 +253,7 @@ Every skill, every zone. Click a zone to expand it — descriptions keep the exa
 
 ### 🟣 Solana / Blockchain
 
-> The deep end: DeFi, perps, tokens, ZK, and on-chain agents — **157 skills**
+> The deep end: DeFi, perps, tokens, ZK, and on-chain agents — **161 skills**
 
 <details>
 <summary>Open the Solana / Blockchain cabinet</summary>
@@ -385,6 +392,10 @@ Every skill, every zone. Click a zone to expand it — descriptions keep the exa
 | [`solana-ralphy-skill`](./skills/solana-ralphy-skill/SKILL.md) | solana-ralphy-skill | Autonomous AI coding loop for Solana development that combines Ralphy-style task execution with Solana program, token launch, dApp, testing, and multi-engine coding workflows. Use when running PRD-driven or parallel Solana implementation tasks. |
 | [`solana-redpill-verifier`](./skills/solana-redpill-verifier/SKILL.md) | solana-redpill-verifier | Solana RedPill TEE verifier development and operations for the `web/solana-redpill-verifier` stack. Use for Pinocchio SVM proof storage, TeeProofV2 PDA layout, StoreProofV2 transactions, RedPill/TDX and NVIDIA NRAS attestation anchoring, CLAWD TEE Gateway setup, OpenAI-compatible attested inference proxying, Solana Attestation Service Token-2022 credentials, TypeScript client integration, OP-TEE signer integration, deployment, and debugging proof anchoring on Solana. |
 | [`solana-rent-free-dev`](./skills/solana-rent-free-dev/SKILL.md) | solana-rent-free-dev | Skill for Solana development using compressed accounts from Light Protocol. Covers compressed token client development (TypeScript) and compressed PDA program development (Rust) across Anchor, native Rust, and Pinocchio. Use cases include token distribution, stablecoin payments, per-user and app state, nullifiers, and ZK applications. |
+| [`solana/lean-onchain-attestation`](./skills/solana/lean-onchain-attestation/SKILL.md) | lean-onchain-attestation | Prepare and inspect unsigned Solana evidence commitments for skills and agent actions. |
+| [`solana/lean-paper-trading`](./skills/solana/lean-paper-trading/SKILL.md) | lean-paper-trading | Evaluate paper-trading plans against formal safety obligations without live orders. |
+| [`solana/lean-proof-verification`](./skills/solana/lean-proof-verification/SKILL.md) | lean-proof-verification | Independently check pinned Lean statements and proof artifacts; distinguish candidate proofs from checked properties. |
+| [`solana/lean-verified-coding`](./skills/solana/lean-verified-coding/SKILL.md) | lean-verified-coding | Prepare sandbox code changes with specified proof obligations and artifact evidence. |
 | [`sponge-wallet`](./skills/sponge-wallet/SKILL.md) | sponge-wallet | Crypto wallet, token swaps, cross-chain bridges, and access to paid external services (search, image gen, web scraping, AI, and more) via x402 payments. |
 | [`swap-planner`](./skills/swap-planner/SKILL.md) | swap-planner | This skill should be used when the user asks to "swap tokens", "trade ETH for USDC", "exchange tokens on Uniswap", "buy tokens", "sell tokens", "convert ETH to stablecoins", "find memecoins", "discover tokens", "research tokens", "tokens to buy", "find tokens to swap", "what should I buy", or mentions swapping, trading, researching, discovering, buying, or exchanging tokens on any Uniswap-supported chain. Supports both known token swaps and token discovery workflows (discovery uses keyword search and web search — there is no live "trending" feed). Generates deep links to execute swaps in the Uniswap interface. |
 | [`swarm-orchestrator`](./skills/swarm-orchestrator/SKILL.md) | swarm-orchestrator | Orchestrate multi-bot trading swarms on Pump.fun with persona-driven agents |
@@ -455,7 +466,7 @@ Every skill, every zone. Click a zone to expand it — descriptions keep the exa
 | [`deprecated/request-refactor-plan`](./skills/deprecated/request-refactor-plan/SKILL.md) | request-refactor-plan | Create a detailed refactor plan with tiny commits via user interview, then file it as a GitHub issue. Use when user wants to plan a refactor, create a refactoring RFC, or break a refactor into safe incremental steps. |
 | [`durable-objects`](./skills/durable-objects/SKILL.md) | durable-objects | Create and review Cloudflare Durable Objects. Use when building stateful coordination (chat rooms, multiplayer games, booking systems), implementing RPC methods, SQLite storage, alarms, WebSockets, or reviewing DO code for best practices. Covers Workers integration, wrangler config, and testing with Vitest. Biases towards retrieval from Cloudflare docs over pre-trained knowledge. |
 | [`emil-design-eng`](./skills/emil-design-eng/SKILL.md) | emil-design-eng | Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits. |
-| [`engineering/ask-matt`](./skills/engineering/ask-matt/SKILL.md) | ask-matt | Ask which skill or flow fits your situation. A router over the skills in this repo. |
+| [`engineering/ask-matt`](./skills/engineering/ask-matt/SKILL.md) | ask-matt | Route engineering questions to the appropriate specification, prototyping, implementation, or handoff workflow. |
 | [`engineering/code-review`](./skills/engineering/code-review/SKILL.md) | code-review | Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes — Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/PRD asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to "review since X". |
 | [`engineering/codebase-design`](./skills/engineering/codebase-design/SKILL.md) | codebase-design | Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary. |
 | [`engineering/domain-modeling`](./skills/engineering/domain-modeling/SKILL.md) | domain-modeling | Build and sharpen a project's domain model. Use when the user wants to pin down domain terminology or a ubiquitous language, record an architectural decision, or when another skill needs to maintain the domain model. |
@@ -974,14 +985,14 @@ Every skill, every zone. Click a zone to expand it — descriptions keep the exa
 | [`engineering/grill-with-docs`](./skills/engineering/grill-with-docs/SKILL.md) | grill-with-docs | A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. |
 | [`engineering/implement`](./skills/engineering/implement/SKILL.md) | implement | Implement a piece of work based on a spec or set of tickets. |
 | [`engineering/improve-codebase-architecture`](./skills/engineering/improve-codebase-architecture/SKILL.md) | improve-codebase-architecture | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
-| [`engineering/prototype`](./skills/engineering/prototype/SKILL.md) | prototype | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. |
+| [`engineering/prototype`](./skills/engineering/prototype/SKILL.md) | engineering-prototype | Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like. |
 | [`engineering/resolving-merge-conflicts`](./skills/engineering/resolving-merge-conflicts/SKILL.md) | resolving-merge-conflicts | Use when you need to resolve an in-progress git merge/rebase conflict. |
 | [`engineering/setup-matt-pocock-skills`](./skills/engineering/setup-matt-pocock-skills/SKILL.md) | setup-matt-pocock-skills | Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills. |
 | [`engineering/tdd`](./skills/engineering/tdd/SKILL.md) | tdd | Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor", or wants integration tests. |
 | [`engineering/to-spec`](./skills/engineering/to-spec/SKILL.md) | to-spec | Turn the current conversation into a spec and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed. |
 | [`engineering/to-tickets`](./skills/engineering/to-tickets/SKILL.md) | to-tickets | Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker — edges as text in one file per ticket locally, or native blocking links on a real tracker. |
 | [`gemini`](./skills/gemini/SKILL.md) | gemini | Gemini CLI for one-shot Q&A, summaries, and generation. |
-| [`harmonic-aristotle`](./skills/harmonic-aristotle/SKILL.md) | harmonic-aristotle | Harmonic Aristotle Formal Verification |
+| [`harmonic-aristotle`](./skills/harmonic-aristotle/SKILL.md) | harmonic-aristotle | Specify and review Rust formal verification work with Harmonic Aristotle, with explicit assumptions and approval boundaries. |
 | [`in-progress/setup-ts-deep-modules`](./skills/in-progress/setup-ts-deep-modules/SKILL.md) | setup-ts-deep-modules | Wire dependency-cruiser into a TypeScript repo so each package is a deep module — implementation hidden in subfolders, reachable only through its entry-point files. User-invoked. |
 | [`in-progress/writing-beats`](./skills/in-progress/writing-beats/SKILL.md) | writing-beats | Writing, exploit — assemble raw material into a journey of beats, grounding each term before a beat leans on it. |
 | [`in-progress/writing-fragments`](./skills/in-progress/writing-fragments/SKILL.md) | writing-fragments | Writing, explore — mine raw fragments, no structure yet. |

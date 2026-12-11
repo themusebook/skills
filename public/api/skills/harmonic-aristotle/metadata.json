@@ -1,7 +1,7 @@
 {
   "slug": "harmonic-aristotle",
   "name": "harmonic-aristotle",
-  "description": "Harmonic Aristotle Formal Verification",
+  "description": "Specify and review Rust formal verification work with Harmonic Aristotle, with explicit assumptions and approval boundaries.",
   "category": "Utilities",
   "skill": "/api/skills/harmonic-aristotle/SKILL.md"
 }

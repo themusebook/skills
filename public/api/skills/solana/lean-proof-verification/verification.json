@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "skill-verification/v1",
+  "slug": "solana/lean-proof-verification",
+  "name": "lean-proof-verification",
+  "description": "Independently check pinned Lean statements and proof artifacts; distinguish candidate proofs from checked properties.",
+  "source": "https://skills.x402agent.io/api/skills/solana/lean-proof-verification/SKILL.md",
+  "metadata": "https://skills.x402agent.io/api/skills/solana/lean-proof-verification/metadata.json",
+  "bundleHash": "sha256-26e17e3a1bbb304ef241db57e4da16762f3bf5e0b51b20a595002438571273fd",
+  "merkleLeaf": "sha256-3abf6fcb120704e7da365f1473c17dc86b605d7c1da668d6261b5eceb3dfc250",
+  "files": [
+    {
+      "path": "references/SkillPolicy.lean",
+      "bytes": 2157,
+      "sha256": "sha256-75965e85c17cd14d00eced8521e78d9ca721b19bfdea23fcbda0a199eb39b35e"
+    },
+    {
+      "path": "references/SPEC.md",
+      "bytes": 1801,
+      "sha256": "sha256-0d271869d1ff647d633d38f7f6d1a53cadea4aa86ad0cfabcc754219d1a23153"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 934,
+      "sha256": "sha256-be0342ed7f15f7621a2c3d11ecafbb2656d557b611078d165a51af7f3cb1dc5f"
+    }
+  ],
+  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "solana": {
+    "cluster": "mainnet-beta",
+    "status": "anchor-ready",
+    "registryProgramId": null,
+    "registryPda": null
+  }
+}

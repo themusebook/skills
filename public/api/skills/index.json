@@ -792,6 +792,30 @@
     "category": "Solana / Blockchain"
   },
   {
+    "slug": "solana/lean-onchain-attestation",
+    "name": "lean-onchain-attestation",
+    "description": "Prepare and inspect unsigned Solana evidence commitments for skills and agent actions.",
+    "category": "Solana / Blockchain"
+  },
+  {
+    "slug": "solana/lean-paper-trading",
+    "name": "lean-paper-trading",
+    "description": "Evaluate paper-trading plans against formal safety obligations without live orders.",
+    "category": "Solana / Blockchain"
+  },
+  {
+    "slug": "solana/lean-proof-verification",
+    "name": "lean-proof-verification",
+    "description": "Independently check pinned Lean statements and proof artifacts; distinguish candidate proofs from checked properties.",
+    "category": "Solana / Blockchain"
+  },
+  {
+    "slug": "solana/lean-verified-coding",
+    "name": "lean-verified-coding",
+    "description": "Prepare sandbox code changes with specified proof obligations and artifact evidence.",
+    "category": "Solana / Blockchain"
+  },
+  {
     "slug": "sponge-wallet",
     "name": "sponge-wallet",
     "description": "Crypto wallet, token swaps, cross-chain bridges, and access to paid external services (search, image gen, web scraping, AI, and more) via x402 payments.",
@@ -1142,7 +1166,7 @@
   {
     "slug": "engineering/ask-matt",
     "name": "ask-matt",
-    "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+    "description": "Route engineering questions to the appropriate specification, prototyping, implementation, or handoff workflow.",
     "category": "Dev Tools / Agents"
   },
   {
@@ -3679,7 +3703,7 @@
   },
   {
     "slug": "engineering/prototype",
-    "name": "prototype",
+    "name": "engineering-prototype",
     "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
     "category": "Utilities"
   },
@@ -3722,7 +3746,7 @@
   {
     "slug": "harmonic-aristotle",
     "name": "harmonic-aristotle",
-    "description": "Harmonic Aristotle Formal Verification",
+    "description": "Specify and review Rust formal verification work with Harmonic Aristotle, with explicit assumptions and approval boundaries.",
     "category": "Utilities"
   },
   {

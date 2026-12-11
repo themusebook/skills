@@ -1,6 +1,6 @@
 ---
 name: ask-matt
-description: Ask which skill or flow fits your situation. A router over the skills in this repo.
+description: Route engineering questions to the appropriate specification, prototyping, implementation, or handoff workflow.
 disable-model-invocation: true
 ---
 

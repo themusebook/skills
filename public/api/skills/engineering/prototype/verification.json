@@ -1,12 +1,12 @@
 {
   "schemaVersion": "skill-verification/v1",
   "slug": "engineering/prototype",
-  "name": "prototype",
+  "name": "engineering-prototype",
   "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
   "source": "https://skills.x402agent.io/api/skills/engineering/prototype/SKILL.md",
   "metadata": "https://skills.x402agent.io/api/skills/engineering/prototype/metadata.json",
-  "bundleHash": "sha256-92cbd6135305580e87b499db615570efbccb3f931a8319853e80453a423d621a",
-  "merkleLeaf": "sha256-021a096fa7bb664f4b90882a9ef31c0779cb0cb01321645ed764e1ce5b39488e",
+  "bundleHash": "sha256-27487fd53185bbe2029a3ddeb406230524ef608b1d8e5ddce00ba86d5d249a41",
+  "merkleLeaf": "sha256-138fe0bd89a0494c34ca36f9344daaf4115711ab101eb1bda710f28ef602a025",
   "files": [
     {
       "path": "LOGIC.md",
@@ -15,8 +15,8 @@
     },
     {
       "path": "SKILL.md",
-      "bytes": 2799,
-      "sha256": "sha256-03074862d4b6e4eaf472aa75146e1d193dd9e3bba0e4303a9b2425562d1d44cc"
+      "bytes": 2811,
+      "sha256": "sha256-1418b96d1557ab6596408353edb0a129aa531269842dc361443bd82889970f7a"
     },
     {
       "path": "UI.md",

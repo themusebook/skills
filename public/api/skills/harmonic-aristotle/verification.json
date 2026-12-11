@@ -2,11 +2,11 @@
   "schemaVersion": "skill-verification/v1",
   "slug": "harmonic-aristotle",
   "name": "harmonic-aristotle",
-  "description": "Harmonic Aristotle Formal Verification",
+  "description": "Specify and review Rust formal verification work with Harmonic Aristotle, with explicit assumptions and approval boundaries.",
   "source": "https://skills.x402agent.io/api/skills/harmonic-aristotle/SKILL.md",
   "metadata": "https://skills.x402agent.io/api/skills/harmonic-aristotle/metadata.json",
-  "bundleHash": "sha256-765b2f4b42f4570a32072a7d1365088a73181bf4eeb9c3083a57e41de1ce7d9e",
-  "merkleLeaf": "sha256-9533ad2afbc1a28874dba2b27467f29453cfc290c46b99bce64f47641c372f75",
+  "bundleHash": "sha256-c9fe526ea703980388b6bf5defeb75ef928b1f77a5f2d4ae021e724f6c87956b",
+  "merkleLeaf": "sha256-d66c3ab1558e1cb51186123959bd6f379fb988dec4ab3d0cd9e5fd75e838fecd",
   "files": [
     {
       "path": "references/cli-and-quirks.md",
@@ -20,8 +20,8 @@
     },
     {
       "path": "SKILL.md",
-      "bytes": 15958,
-      "sha256": "sha256-f90dba084aef51e88913cabd4d19f7fdf025c5fc9ff124fa7aa93ce446bdbe5a"
+      "bytes": 16130,
+      "sha256": "sha256-374107dc07e8f98d42410dbcab6a7b2c30799b515f5e9048469bfe0542fa5ed5"
     },
     {
       "path": "skill.yaml",

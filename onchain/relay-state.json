@@ -1,10 +1,10 @@
 {
   "schemaVersion": "skillhub-relay-state/v1",
-  "updatedAt": "2026-11-24T21:27:46.953Z",
+  "updatedAt": "2026-12-11T23:42:18.864Z",
   "reason": "one-shot",
-  "totalSkills": 629,
+  "totalSkills": 649,
   "nvidiaSkills": 229,
-  "merkleRoot": "sha256-eb74a785a183b3e21892e3f82bf57ed207f416c9562d8d2d99654274fd5ff426",
-  "catalogHash": "sha256-8811b2fe0a7c308416239da739487022dff4d37641165409dc668a3506a9077c",
-  "durationMs": 4202
+  "merkleRoot": "sha256-4e9bdf870af1ed670cc21645462b97f9fbcf115b6ea0f59c89180f23a22f53fc",
+  "catalogHash": "sha256-732caf8fde9b0f0d37b71f6ec3c245e5a1063209b3b359ed6729cc4b876fd152",
+  "durationMs": 2712
 }

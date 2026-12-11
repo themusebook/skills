@@ -7,9 +7,9 @@
   "cluster": "mainnet-beta",
   "status": "anchor-ready",
   "hashAlgorithm": "sha256",
-  "totalSkills": 645,
-  "catalogHash": "sha256-3021b1ccd45299191425c575977c21f81e62ca7de2be56252b804f2100a3cf5a",
-  "merkleRoot": "sha256-152eba8500697e52136a32aaf131b0a4e6f2d1919ffa4647f75caf00361e343a",
+  "totalSkills": 649,
+  "catalogHash": "sha256-732caf8fde9b0f0d37b71f6ec3c245e5a1063209b3b359ed6729cc4b876fd152",
+  "merkleRoot": "sha256-4e9bdf870af1ed670cc21645462b97f9fbcf115b6ea0f59c89180f23a22f53fc",
   "solana": {
     "registryProgramId": null,
     "registryPda": null,
@@ -1479,6 +1479,50 @@
       "verification": "/api/skills/solana-rent-free-dev/verification.json"
     },
     {
+      "slug": "solana/lean-onchain-attestation",
+      "name": "lean-onchain-attestation",
+      "description": "Prepare and inspect unsigned Solana evidence commitments for skills and agent actions.",
+      "category": "Solana / Blockchain",
+      "bundleHash": "sha256-b64c9035a16630b7904eea0eb111e0b4f235795982dd468f86c7abe8cdf4973e",
+      "merkleLeaf": "sha256-246c28fcb6ec2a954225b3b49629e555b7b1d036a4c9cfd0917d642abce1853a",
+      "fileCount": 1,
+      "metadata": "/api/skills/solana/lean-onchain-attestation/metadata.json",
+      "verification": "/api/skills/solana/lean-onchain-attestation/verification.json"
+    },
+    {
+      "slug": "solana/lean-paper-trading",
+      "name": "lean-paper-trading",
+      "description": "Evaluate paper-trading plans against formal safety obligations without live orders.",
+      "category": "Solana / Blockchain",
+      "bundleHash": "sha256-a1937bd4fa93690a2864eda48974318e113616c3703e9ae1bfedce0b73d2b966",
+      "merkleLeaf": "sha256-863c88ef2aa27e06fb6fde9d988283d1d3860539526b4d07944f0efb89886018",
+      "fileCount": 1,
+      "metadata": "/api/skills/solana/lean-paper-trading/metadata.json",
+      "verification": "/api/skills/solana/lean-paper-trading/verification.json"
+    },
+    {
+      "slug": "solana/lean-proof-verification",
+      "name": "lean-proof-verification",
+      "description": "Independently check pinned Lean statements and proof artifacts; distinguish candidate proofs from checked properties.",
+      "category": "Solana / Blockchain",
+      "bundleHash": "sha256-26e17e3a1bbb304ef241db57e4da16762f3bf5e0b51b20a595002438571273fd",
+      "merkleLeaf": "sha256-3abf6fcb120704e7da365f1473c17dc86b605d7c1da668d6261b5eceb3dfc250",
+      "fileCount": 3,
+      "metadata": "/api/skills/solana/lean-proof-verification/metadata.json",
+      "verification": "/api/skills/solana/lean-proof-verification/verification.json"
+    },
+    {
+      "slug": "solana/lean-verified-coding",
+      "name": "lean-verified-coding",
+      "description": "Prepare sandbox code changes with specified proof obligations and artifact evidence.",
+      "category": "Solana / Blockchain",
+      "bundleHash": "sha256-e99f7edd5d0f508e671a8b9306664fbd1cda9f33a980d034990558754a02a6b1",
+      "merkleLeaf": "sha256-29f4a7b507440a75e27c53f82218355794889ffefaef299c31825c272a6c8b6b",
+      "fileCount": 1,
+      "metadata": "/api/skills/solana/lean-verified-coding/metadata.json",
+      "verification": "/api/skills/solana/lean-verified-coding/verification.json"
+    },
+    {
       "slug": "sponge-wallet",
       "name": "sponge-wallet",
       "description": "Crypto wallet, token swaps, cross-chain bridges, and access to paid external services (search, image gen, web scraping, AI, and more) via x402 payments.",
@@ -2119,10 +2163,10 @@
     {
       "slug": "engineering/ask-matt",
       "name": "ask-matt",
-      "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+      "description": "Route engineering questions to the appropriate specification, prototyping, implementation, or handoff workflow.",
       "category": "Dev Tools / Agents",
-      "bundleHash": "sha256-91e26eaf1a40f32057749c111a0afa4c7f558cd766986ac44390dc042c3f1b7b",
-      "merkleLeaf": "sha256-f5cd9010b7dd1f5a976449c3e6dbea1312f5b8ff4ea928a2f1ed0002d8b4ae9e",
+      "bundleHash": "sha256-1aa11593f983b7ce99d380251914cb5dfb7f16fd998717cee010368dbd7c8b67",
+      "merkleLeaf": "sha256-29c2f4b60cbec748f01418f005418d989774381936cb4bfef17cbe3764e03878",
       "fileCount": 1,
       "metadata": "/api/skills/engineering/ask-matt/metadata.json",
       "verification": "/api/skills/engineering/ask-matt/verification.json"
@@ -6771,11 +6815,11 @@
     },
     {
       "slug": "engineering/prototype",
-      "name": "prototype",
+      "name": "engineering-prototype",
       "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
       "category": "Utilities",
-      "bundleHash": "sha256-92cbd6135305580e87b499db615570efbccb3f931a8319853e80453a423d621a",
-      "merkleLeaf": "sha256-021a096fa7bb664f4b90882a9ef31c0779cb0cb01321645ed764e1ce5b39488e",
+      "bundleHash": "sha256-27487fd53185bbe2029a3ddeb406230524ef608b1d8e5ddce00ba86d5d249a41",
+      "merkleLeaf": "sha256-138fe0bd89a0494c34ca36f9344daaf4115711ab101eb1bda710f28ef602a025",
       "fileCount": 3,
       "metadata": "/api/skills/engineering/prototype/metadata.json",
       "verification": "/api/skills/engineering/prototype/verification.json"
@@ -6849,10 +6893,10 @@
     {
       "slug": "harmonic-aristotle",
       "name": "harmonic-aristotle",
-      "description": "Harmonic Aristotle Formal Verification",
+      "description": "Specify and review Rust formal verification work with Harmonic Aristotle, with explicit assumptions and approval boundaries.",
       "category": "Utilities",
-      "bundleHash": "sha256-765b2f4b42f4570a32072a7d1365088a73181bf4eeb9c3083a57e41de1ce7d9e",
-      "merkleLeaf": "sha256-9533ad2afbc1a28874dba2b27467f29453cfc290c46b99bce64f47641c372f75",
+      "bundleHash": "sha256-c9fe526ea703980388b6bf5defeb75ef928b1f77a5f2d4ae021e724f6c87956b",
+      "merkleLeaf": "sha256-d66c3ab1558e1cb51186123959bd6f379fb988dec4ab3d0cd9e5fd75e838fecd",
       "fileCount": 4,
       "metadata": "/api/skills/harmonic-aristotle/metadata.json",
       "verification": "/api/skills/harmonic-aristotle/verification.json"
