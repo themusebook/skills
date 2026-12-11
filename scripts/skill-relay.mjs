@@ -77,6 +77,7 @@ async function runPipeline({ reason }) {
   const started = Date.now();
   console.log(`[${ts()}] relay start (${reason})`);
 
+  await run("node", ["--test", "scripts/lean-admission.test.mjs", "scripts/lean-certificate.test.mjs", "scripts/lean-witness.test.mjs"]);
   await run("node", ["scripts/build-catalog.mjs"]);
   await run("node", ["scripts/smoke-test-skills.mjs"]);
 

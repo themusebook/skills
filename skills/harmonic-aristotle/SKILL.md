@@ -1,3 +1,8 @@
+---
+name: harmonic-aristotle
+description: Specify and review Rust formal verification work with Harmonic Aristotle, with explicit assumptions and approval boundaries.
+---
+
 # Harmonic Aristotle Formal Verification
 
 ## Know what Aristotle is, and what it is not
