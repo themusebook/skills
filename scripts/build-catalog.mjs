@@ -94,6 +94,10 @@ const EMILKOWALSKI_SKILLS = [
 ];
 
 const CATEGORY_OVERRIDES = new Map([
+  ["solana/lean-proof-verification", "Solana / Blockchain"],
+  ["solana/lean-verified-coding", "Solana / Blockchain"],
+  ["solana/lean-paper-trading", "Solana / Blockchain"],
+  ["solana/lean-onchain-attestation", "Solana / Blockchain"],
   ...EMILKOWALSKI_SKILLS.map((slug) => [slug, "Dev Tools / Agents"]),
   ["ask-mcp", "Solana / Blockchain"],
   ["compressed-pda", "Solana / Blockchain"],
@@ -540,6 +544,7 @@ function renderReadme(catalog) {
   const googleCount = catalog.filter((skill) => skill.slug.startsWith("google/")).length;
   const nvidiaCount = catalog.filter((skill) => skill.slug.startsWith("nvidia/")).length;
   const featuredRuns = [
+    ["🔬 LEAN skill research", "candidate formal policy proofs, sandbox coding, paper trading and unsigned on-chain evidence; verification pending", catalog.filter((skill) => ["solana/lean-proof-verification", "solana/lean-verified-coding", "solana/lean-paper-trading", "solana/lean-onchain-attestation"].includes(skill.slug))],
     // Premiere offerings — lead the hub with these families.
     ["🎯 Engineering mode", "ship software the Matt Pocock way: TDD, triage, implement, architecture, specs, tickets", catalog.filter((skill) => skill.slug.startsWith("engineering/"))],
     ["🧭 Agent orchestration mode", "goal loops, handoffs, subagents, deep SWE runs, self-scheduling", catalog.filter((skill) => skill.slug.startsWith("agent-orchestration/"))],
