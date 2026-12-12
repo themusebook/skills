@@ -1,0 +1,27 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {generateKeyPairSync,createHash} from "node:crypto";
+import {issueWitnessV2,verifyWitnessV2} from "./lean-witness-v2.mjs";
+const read=p=>readFileSync(new URL("../evidence/lean/"+p,import.meta.url));
+const evidence={payloadBytes:read("v2/certificate.json"),envelopeBytes:read("v2/envelope.json"),logBytes:read("v2/guardian-log.txt"),certificateBytes:read("v1/certificate.json"),reportBytes:read("v1/kernel-report.json"),witnessBytes:read("v1/witness-receipt.json"),trust:JSON.parse(read("v1/witness-trust.json"))};
+const trust=JSON.parse(read("v2/witness-trust.json"));
+const {privateKey}=generateKeyPairSync("ed25519");
+test("unapproved private key cannot issue v2",()=>assert.throws(()=>issueWitnessV2({evidence,trust,privateKey,issuedAt:"2026-12-11T00:00:00.000Z"}),/issuer not trusted/));
+const receipt={schema:"clawd.lean-witness.v2",scope:"restricted-dispatcher-evidence-only",certificateSha256:"9c49d25a9f6cded139330863c59b8f004da0d0fabf853715b7b201be94de2d98",guardianLogSha256:"3b9b7ec7fea434f2db4e9c05fe49fa706c781db448b105aad900b90a21442f5c",priorWitnessSha256:"706deb49bb40651b19cf9fd0dfbfae2194572e80ffd6e4e501ad442fb1dca0d1",issuerKeyId:trust.keys[0].keyId,issuedAt:"2026-12-11T00:00:00.000Z",signature:"0".repeat(128)};
+test("fabricated receipt rejected",()=>assert.throws(()=>verifyWitnessV2({evidence,trust,receipt}),/signature invalid/));
+test("revoked v2 trust rejected",()=>assert.throws(()=>verifyWitnessV2({evidence,trust:{...trust,keys:[]},receipt}),/issuer not trusted/));
+test("modified scope rejected",()=>assert.throws(()=>verifyWitnessV2({evidence,trust,receipt:{...receipt,scope:"execution"}}),/evidence binding/));
+test("v1 receipt cannot be substituted",()=>assert.throws(()=>verifyWitnessV2({evidence,trust,receipt:JSON.parse(evidence.witnessBytes)}),/receipt shape/));
+test("ephemeral approved test issuer signs and verifies v2 without granting execution",()=>{
+ const {privateKey,publicKey}=generateKeyPairSync("ed25519");
+ const publicKeyPem=publicKey.export({format:"pem",type:"spki"});
+ const keyId=createHash("sha256").update(publicKey.export({format:"der",type:"spki"})).digest("hex");
+ const localEvidence={...evidence,trust:{...evidence.trust,keys:[...evidence.trust.keys,{...evidence.trust.keys[0],keyId,publicKeyPem}]}};
+ const localTrust={...trust,keys:[{...trust.keys[0],keyId,publicKeyPem}]};
+ const signed=issueWitnessV2({evidence:localEvidence,trust:localTrust,privateKey,issuedAt:"2026-12-11T00:00:00.000Z"});
+ const result=verifyWitnessV2({evidence:localEvidence,trust:localTrust,receipt:signed});
+ assert.equal(result.authorizesExecution,false);
+ assert.equal(result.certifiesSkill,false);
+ assert.throws(()=>verifyWitnessV2({evidence:localEvidence,trust:localTrust,receipt:{...signed,issuedAt:"2026-12-12T00:00:00.000Z"}}),/signature invalid/);
+});
