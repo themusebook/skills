@@ -1,5 +1,8 @@
 {
-  "status": "unsigned",
+  "status": "authenticated-policy-model-evidence",
+  "issuerKeyId": "eeb9c2672dafb09cb852106b5ca9381508fcdf24dc6612246428b1074893762e",
+  "certificateSha256": "0d23f39abd40ce7fb2862807f1e247eb631f09bc4a0014ee9e7700dc22b79153",
   "certifiesSkill": false,
-  "authorizesExecution": false
+  "authorizesExecution": false,
+  "attestation": "not_submitted"
 }
